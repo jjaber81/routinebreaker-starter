@@ -1,0 +1,1 @@
+export default function Home(){return(<main><h1>Break your routine</h1><p>Tell us what you like, and we’ll plan nearby activities and connect you with like‑minded people.</p><a href="/discover">Start discovering →</a></main>);}

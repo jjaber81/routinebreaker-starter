@@ -1,0 +1,15 @@
+{
+  "name": "routinebreaker",
+  "private": true,
+  "version": "0.1.0",
+  "packageManager": "pnpm@9.0.0",
+  "scripts": {
+    "dev:web": "pnpm --filter @rb/web dev",
+    "dev:api": "pnpm --filter @rb/api dev",
+    "build": "pnpm -r build"
+  },
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ]
+}
